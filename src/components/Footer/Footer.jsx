@@ -4,8 +4,8 @@ import { IoIosArrowForward } from "react-icons/io"
 
 const Footer = () => {
   return (
-    <Footer className='bg-zinc-100 py-20'>
-        <div className='flrx flex-wrap gap-y-12 max-w-[1400px] mx-auto px-10'>
+    <footer className='bg-zinc-100 py-20'>
+        <div className='flex flex-wrap gap-y-12 max-w-[1400px] mx-auto px-10'>
             <div className='flex-1 basis-[300px]'>
             <a href='#' className='text-3xl font-bold'>
                 Gr<span className='text-orange-500 uppercase'>o</span>cify
@@ -45,7 +45,7 @@ const Footer = () => {
             </ul>
 
             <div className='flex-1'>
-                <h5 className='tex-zinc-800 text-2xl font-bold'>Stay Connected</h5>
+                <h5 className='text-zinc-800 text-2xl font-bold'>Stay Connected</h5>
                 <p className='mt-6 text-zinc-600'>
                     Questions or Feedback?<br/>
                     we'd  love to hear from you.
@@ -59,7 +59,7 @@ const Footer = () => {
                </div>
             </div>
         </div>
-    </Footer>
+    </footer>
   )
 }
 
